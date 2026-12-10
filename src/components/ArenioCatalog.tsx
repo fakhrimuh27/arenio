@@ -436,7 +436,7 @@ export default function ArenioCatalog({
 
               <div className="px-6 pb-10 pt-2 text-center md:col-span-5 md:py-12 md:pr-12 md:pl-4 md:text-left">
                 <p className="mb-2 text-xs font-bold tracking-[0.22em] text-[#6E4226] uppercase">
-                  ARENIO Craftsmanship
+                  ARENIO Craftsmanship • Handcrafted in Indonesia
                 </p>
                 <h1 className="text-3xl font-extrabold tracking-tight text-[#14171C] uppercase sm:text-4xl lg:text-[42px] lg:leading-[1.08]">
                   STEP INTO YOUR STYLE
